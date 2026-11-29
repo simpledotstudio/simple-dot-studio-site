@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Resonate: Manifest &amp; Affirm — Privacy Policy &amp; Terms</title>
+<meta name="description" content="Privacy Policy and Terms &amp; Conditions for Resonate: Manifest &amp; Affirm by SimpleDot Studio." />
+<link rel="icon" href="Images/simpledot_dot_mark.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&amp;family=Poppins:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style>
+:root {
+  color-scheme: dark;
+  --blue: #0081cc;
+  --cyan: #29c7ff;
+  --yellow: #ffca28;
+  --grad-1: linear-gradient(135deg, var(--blue), var(--cyan));
+  --bg: #070b14;
+  --surface: rgba(255, 255, 255, 0.06);
+  --surface-strong: rgba(255, 255, 255, 0.1);
+  --border: rgba(255, 255, 255, 0.12);
+  --text: #f3f6fb;
+  --text-dim: #aab3c5;
+  --radius-lg: 28px;
+  --shadow-glow: 0 10px 40px rgba(0, 129, 204, 0.35);
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; background-color: var(--bg); }
+body { margin: 0; font-family: 'Poppins', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.75; overflow-x: hidden; }
+h1, h2, h3 { font-family: 'Baloo 2', 'Poppins', sans-serif; line-height: 1.2; font-weight: 700; }
+p, li { color: var(--text-dim); }
+a { color: var(--cyan); }
+a:hover { color: var(--yellow); }
+ul { padding-left: 1.3rem; margin-top: 0.6rem; }
+li { margin-bottom: 0.55rem; }
+.container { width: 100%; max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+.bg-blobs { position: fixed; inset: 0; z-index: -1; overflow: hidden; background: radial-gradient(ellipse at top, #101a2e 0%, var(--bg) 60%); }
+.blob { position: absolute; width: 400px; height: 400px; border-radius: 50%; filter: blur(90px); opacity: 0.25; background: var(--blue); top: -140px; left: -100px; }
+.blob:last-child { background: var(--yellow); top: 35%; left: auto; right: -140px; opacity: 0.16; }
+.site-header { position: fixed; inset: 0 0 auto; z-index: 10; padding: 16px 0; transition: background 0.3s var(--ease), padding 0.3s var(--ease); }
+.site-header.scrolled { background: rgba(7, 11, 20, 0.88); backdrop-filter: blur(16px); padding: 10px 0; border-bottom: 1px solid var(--border); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.logo-badge { display: flex; align-items: center; background: #fff; border-radius: 14px; padding: 7px 12px; }
+.logo-badge img { height: 22px; width: auto; }
+.doc-nav { display: flex; gap: 10px; flex-wrap: wrap; }
+.doc-nav a, .back-link { display: inline-flex; align-items: center; font-size: 0.85rem; font-weight: 600; padding: 8px 16px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); color: var(--text-dim); text-decoration: none; }
+.doc-nav a.active-link, .doc-nav a:hover { color: #fff; background: var(--grad-1); }
+.back-link { color: var(--text); }
+main { padding: 150px 0 90px; }
+.doc-hero { text-align: center; max-width: 720px; margin: 0 auto 50px; }
+.eyebrow { display: inline-flex; gap: 8px; font-size: 0.82rem; font-weight: 600; text-transform: uppercase; color: var(--yellow); background: rgba(255, 202, 40, 0.1); border: 1px solid rgba(255, 202, 40, 0.3); padding: 8px 16px; border-radius: 999px; margin-bottom: 18px; }
+.doc-hero h1 { font-size: clamp(2rem, 4vw, 2.8rem); }
+section { margin-top: 28px; padding: 40px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); scroll-margin-top: 100px; }
+.section-heading { display: inline-flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
+.section-heading::before { content: ''; width: 44px; height: 4px; background: var(--grad-1); border-radius: 999px; }
+h2 { font-size: clamp(1.5rem, 2.4vw, 1.9rem); margin: 0; }
+h3 { margin-top: 1.75rem; margin-bottom: 0.65rem; font-size: 1.05rem; }
+.footer-note { margin-top: 40px; text-align: center; }
+.site-footer-mini { border-top: 1px solid var(--border); padding: 30px 0; text-align: center; }
+.site-footer-mini p { margin: 0; font-size: 0.85rem; }
+.back-to-top { position: fixed; bottom: 28px; right: 28px; width: 48px; height: 48px; border-radius: 50%; background: var(--grad-1); color: #fff; border: 0; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity 0.3s; }
+.back-to-top.visible { opacity: 1; pointer-events: auto; }
+@media (max-width: 720px) {
+  .header-inner { flex-wrap: wrap; row-gap: 12px; }
+  .doc-nav { order: 3; width: 100%; justify-content: center; }
+  main { padding-top: 190px; }
+  section { padding: 26px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<div class="bg-blobs" aria-hidden="true"><div class="blob"></div><div class="blob"></div></div>
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="logo-badge"><img src="Images/simpledot_logo_cropped.png" alt="SimpleDot Studio" /></span></a>
+    <nav class="doc-nav" aria-label="Legal sections">
+      <a href="#privacy-policy" class="active-link">Privacy Policy</a>
+      <a href="#terms-and-conditions">Terms &amp; Conditions</a>
+    </nav>
+    <a href="index.html" class="back-link"><i class="fa-solid fa-arrow-left"></i>&nbsp; Back to Home</a>
+  </div>
+</header>
+<main>
+  <div class="container">
+    <div class="doc-hero">
+      <span class="eyebrow"><i class="fa-solid fa-file-shield"></i> Legal</span>
+      <h1>Resonate: Manifest &amp; Affirm</h1>
+      <p>Privacy Policy &amp; Terms &amp; Conditions from SimpleDot Studio.</p>
+    </div>
+    <section id="privacy-policy">
+      <div class="section-heading"><h2>Privacy Policy</h2></div>
+      <p>This policy describes how SimpleDot Studio (the "Service Provider") handles information when you use Resonate: Manifest &amp; Affirm and its related services (the "Application").</p>
+
+      <h3>Information the Application Handles</h3>
+      <p>Depending on the features you choose to use and the permissions you grant, the Application may handle:</p>
+      <ul>
+        <li>Affirmations, intentions, journal or ritual entries, and card designs that you create or personalize.</li>
+        <li>App settings, including selected decks, audio preferences, reminders, and widget or watch preferences.</li>
+        <li>Basic device and app information needed to operate, secure, and troubleshoot the Application.</li>
+      </ul>
+      <p>Some information may be stored on your device. If you use multi-device sync, the app data needed for that feature may be sent to the sync service configured for the Application. The exact data and provider can depend on the app version and settings you use.</p>
+
+      <h3>Audio, Notifications, Widgets, and Sharing</h3>
+      <p>Affirmation voice playback may use your device's text-to-speech engine. Depending on your device and selected speech services, speech processing may be performed locally or by a provider whose own privacy terms apply. Ambient audio playback does not require you to submit personal information.</p>
+      <p>If you enable reminders or alarms, the Application uses notification capabilities to deliver them. Widgets and Wear OS features may display information you select within the Application. You can manage notification and device permissions through your operating system settings.</p>
+      <p>When you export a card or choose to share it, the card and any content included in it are passed to the destination you select. That destination's privacy policy and practices then apply. Do not include information in a card that you do not want to share.</p>
+
+      <h3>Use of Information and Service Providers</h3>
+      <p>Information is used to provide the features you request, maintain and improve the Application, respond to support requests, protect the service, and meet legal obligations. The Application may rely on third-party providers for distribution, sync, speech, diagnostics, or other features. Providers only receive information as needed for the services they provide or as otherwise described when you use a feature. Their own privacy policies also apply.</p>
+      <p>The Service Provider does not sell your personal information. Information may be disclosed if required by law, to protect users and the Service Provider, or to service providers acting on the Service Provider's behalf.</p>
+
+      <h3>Retention, Access, and Deletion</h3>
+      <p>Information stored only on your device can generally be removed by deleting it in the Application or uninstalling the Application. Uninstalling may not delete information already synced or shared with a third-party service. You may request access to, correction of, or deletion of personal information held by the Service Provider by contacting <a href="mailto:simpledotstudios@gmail.com">simpledotstudios@gmail.com</a>. Retention may continue where required for legal, security, or operational purposes.</p>
+
+      <h3>Security and International Transfers</h3>
+      <p>The Service Provider uses reasonable administrative, technical, and organizational safeguards appropriate to the information handled. No method of electronic storage or transmission is completely secure. Service providers may process information in countries other than your own; where required, appropriate legal safeguards will be used.</p>
+
+      <h3>Children's Privacy</h3>
+      <p>The Application is not directed to children under 16, or the higher minimum age required by local law. The Service Provider does not knowingly collect personal information from children in violation of applicable law. A parent or guardian who believes a child has provided personal information may contact <a href="mailto:simpledotstudios@gmail.com">simpledotstudios@gmail.com</a> to request its review or deletion.</p>
+
+      <h3>Your Privacy Rights</h3>
+      <p>Depending on where you live, you may have rights to access, correct, delete, or restrict certain processing of your personal information, and to withdraw consent where processing relies on consent. California residents may also have rights under the CCPA/CPRA, including the right to know, delete, correct, and opt out of sale or sharing where applicable. Contact <a href="mailto:simpledotstudios@gmail.com">simpledotstudios@gmail.com</a> to make a request.</p>
+
+      <h3>Changes and Contact</h3>
+      <p>This policy may be updated from time to time. Changes will be posted on this page with an updated effective date. This policy is effective as of 2026-11-29.</p>
+      <p>For privacy questions or requests, contact SimpleDot Studio at <a href="mailto:simpledotstudios@gmail.com">simpledotstudios@gmail.com</a>.</p>
+    </section>
+
+    <section id="terms-and-conditions">
+      <div class="section-heading"><h2>Terms &amp; Conditions</h2></div>
+      <p>These Terms apply to your use of Resonate: Manifest &amp; Affirm and related services operated by SimpleDot Studio (the "Service Provider"). By using the Application, you agree to these Terms.</p>
+
+      <h3>Use of the Application</h3>
+      <p>The Service Provider grants you a limited, personal, non-exclusive, non-transferable, revocable license to use the Application in accordance with these Terms and applicable law. You may not copy, modify, distribute, reverse engineer, or misuse the Application except where applicable law permits.</p>
+
+      <h3>Your Content</h3>
+      <p>You retain your rights to affirmations, intentions, journal entries, and card designs that you create. You are responsible for your content and for ensuring that you have the rights needed to use or share it. By choosing a sync or sharing feature, you authorize the processing needed to provide that feature. Do not use the Application to violate another person's rights or applicable law.</p>
+
+      <h3>Wellness Disclaimer</h3>
+      <p>Resonate provides tools for reflection, motivation, and personal wellness. It is not medical, mental-health, financial, or professional advice, and it does not guarantee that affirmations, rituals, or manifestation practices will produce a particular result. Seek a qualified professional for advice suited to your circumstances.</p>
+
+      <h3>Third-Party Services</h3>
+      <p>The Application may interoperate with third-party services, including app distribution, device speech, cloud sync, or sharing destinations. Those services are governed by their own terms and privacy policies. The Service Provider is not responsible for third-party services that it does not operate.</p>
+
+      <h3>Updates, Availability, and Termination</h3>
+      <p>The Application may change as it is updated, and some features may require a compatible device, permissions, or third-party services. The Service Provider may suspend or discontinue the Application or a feature where reasonably necessary. You may stop using the Application at any time by uninstalling it; this does not automatically remove information held by third parties.</p>
+
+      <h3>Limitation of Liability</h3>
+      <p>To the fullest extent permitted by law, the Application is provided without warranties beyond those that cannot lawfully be excluded. The Service Provider is not liable for indirect or consequential losses arising from use of the Application. Nothing in these Terms excludes liability that cannot be excluded under applicable law, including liability for death or personal injury caused by negligence, fraud, or your mandatory consumer rights.</p>
+
+      <h3>Governing Law and Changes</h3>
+      <p>These Terms are governed by the laws applicable where the Service Provider is established, subject to mandatory consumer protections in your jurisdiction. The Service Provider may update these Terms by posting a revised version on this page. Continued use after an update takes effect means you accept the revised Terms to the extent permitted by law. These Terms are effective as of 2026-11-29.</p>
+
+      <h3>Contact</h3>
+      <p>Questions about these Terms may be sent to <a href="mailto:simpledotstudios@gmail.com">simpledotstudios@gmail.com</a>.</p>
+    </section>
+    <p class="footer-note">Questions about this document? Reach us at <a href="mailto:simpledotstudios@gmail.com">simpledotstudios@gmail.com</a>.</p>
+  </div>
+</main>
+<div class="site-footer-mini"><div class="container"><p>&copy; <span id="year"></span> SimpleDot Studio. All rights reserved. &middot; <a href="index.html">Back to SimpleDot Studio</a></p></div></div>
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const header = document.getElementById('siteHeader');
+  const backToTop = document.getElementById('backToTop');
+  const yearEl = document.getElementById('year');
+  yearEl.textContent = new Date().getFullYear();
+  const onScroll = () => {
+    header.classList.toggle('scrolled', window.scrollY > 30);
+    backToTop.classList.toggle('visible', window.scrollY > 500);
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  const navLinks = document.querySelectorAll('.doc-nav a');
+  const sections = document.querySelectorAll('main section[id]');
+  const sectionObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        navLinks.forEach((link) => link.classList.toggle('active-link', link.getAttribute('href') === `#${entry.target.id}`));
+      }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+  sections.forEach((section) => sectionObserver.observe(section));
+});
+</script>
+</body>
+</html>
